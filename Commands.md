@@ -8,6 +8,10 @@
 ## Fun
 **danbooru** - Search Danbooru for some cool anime images! (NSFW)
 * Alias(es): **db**
+* Parameters:
+  * **tag1**
+  * **tag2** (Optional)
+  * **tag3** (Optional) - Please note that usual Danbooru searches only consist of 2 tags and will not accept a third unless it's ``rating:safe``.
 
 **garfield** - Show the most recent page of the holy bible.
 * Alias(es): **bible**
