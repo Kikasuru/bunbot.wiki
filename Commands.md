@@ -19,3 +19,5 @@
   * **rand** - Show a random page of the holy bible.
 
 **suwako** - Suwako has an announcement to make. (Ported from Niit.)
+* Parameters:
+  * **text**
