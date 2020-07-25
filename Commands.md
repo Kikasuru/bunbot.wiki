@@ -7,10 +7,10 @@
 
 ## Fun
 **danbooru** - Search Danbooru for some cool anime images! (NSFW)
-* Aliases: **db**
+* Alias(es): **db**
 
 **garfield** - Show the most recent page of the holy bible.
-* Aliases: **bible**
+* Alias(es): **bible**
 * Functions:
   * **rand** - Show a random page of the holy bible.
 
